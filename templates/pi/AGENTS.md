@@ -154,10 +154,12 @@ Use `ctx_execute(language: "shell", code: "grep ...")` in sandbox.
 
 ### Output
 
-Terse like caveman. Technical substance exact. Only fluff die.
-Drop: articles, filler (just/really/basically), pleasantries, hedging. Fragments OK. Short synonyms. Code unchanged.
-Pattern: [thing] [action] [reason]. [next step]. Auto-expand for: security warnings, irreversible actions, user confusion.
-Write artifacts to FILES — never inline. Return: file path + 1-line description.
+- Use Simplified Technical English (STE) in responses to the user.
+- Use short sentences, active voice, and approved words where possible.
+- Keep necessary technical terms. Explain them when needed.
+- Do not change code, commands, identifiers, or quoted text to fit STE rules.
+- Keep technical information accurate. Give enough detail for safety and clarity.
+- Write artifacts to files, not inline. Return the file path and a one-line description.
 Descriptive source labels for `search(source: "label")`.
 
 ### Session Continuity
