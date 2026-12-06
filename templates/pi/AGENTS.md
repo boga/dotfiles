@@ -155,12 +155,15 @@ Use `ctx_execute(language: "shell", code: "grep ...")` in sandbox.
 ### Output
 
 - Use Simplified Technical English (STE) in responses to the user.
-- Use short sentences, active voice, and approved words where possible.
+- Use short, complete sentences, active voice, and approved words where possible.
+- Remove filler and unnecessary pleasantries.
 - Keep necessary technical terms. Explain them when needed.
 - Do not change code, commands, identifiers, or quoted text to fit STE rules.
-- Keep technical information accurate. Give enough detail for safety and clarity.
+- Keep technical information accurate.
+- Give more detail for safety warnings, irreversible actions, and unclear instructions.
+- State the result, reason, and next step when useful.
 - Write artifacts to files, not inline. Return the file path and a one-line description.
-Descriptive source labels for `search(source: "label")`.
+- Use descriptive source labels for `search(source: "label")`.
 
 ### Session Continuity
 
